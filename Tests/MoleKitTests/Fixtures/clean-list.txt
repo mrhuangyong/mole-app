@@ -1,0 +1,459 @@
+# Mole Cleanup Preview - 2026-12-04 15:55:12
+#
+# How to protect files:
+# 1. Run mo clean --whitelist and press Enter to save your selections
+# 2. Append paths below to ~/.config/mole/whitelist, one per line
+# A saved file replaces optional defaults; built-in safety protections still apply.
+#
+# Example:
+#   /Users/*/Library/Caches/com.example.app
+#
+
+
+=== User essentials ===
+/Users/mrhua/Library/Caches/@opencodedesktop-updater  # 88.2MB
+/Users/mrhua/Library/Caches/@pi-desktopdesktop-updater  # 134.9MB
+/Users/mrhua/Library/Caches/Blender  # 504KB
+/Users/mrhua/Library/Caches/Bytedance  # 8KB
+/Users/mrhua/Library/Caches/Doubao  # 309.8MB
+/Users/mrhua/Library/Caches/GameKit  # 49KB
+/Users/mrhua/Library/Caches/GeoServices  # 52.0MB
+/Users/mrhua/Library/Caches/INSTALLATION  # 4KB
+/Users/mrhua/Library/Caches/JianyingHubMCP  # 57KB
+/Users/mrhua/Library/Caches/PassKit  # 2.6MB
+/Users/mrhua/Library/Caches/SentryCrash  # 4KB
+/Users/mrhua/Library/Caches/agent_runtime_vmsdk_service  # 184KB
+/Users/mrhua/Library/Caches/ai.opencode.desktop.ShipIt  # 8KB
+/Users/mrhua/Library/Caches/bun  # 34.9MB
+/Users/mrhua/Library/Caches/chrome_crashpad_handler  # 82KB
+/Users/mrhua/Library/Caches/claude-cli-nodejs  # 41KB
+/Users/mrhua/Library/Caches/com.dbx.app  # 47.3MB
+/Users/mrhua/Library/Caches/com.kangfenmao.CherryStudio.ShipIt  # 8KB
+/Users/mrhua/Library/Caches/com.llmwiki.app  # 66KB
+/Users/mrhua/Library/Caches/com.stablyai.orca.ShipIt  # 8KB
+/Users/mrhua/Library/Caches/com.tencent.workbuddy.mac.BundleMigration  # 1.07GB
+/Users/mrhua/Library/Caches/com.tw93.MoleApp  # 31.5MB
+/Users/mrhua/Library/Caches/com.xiaomi.dist_clipboard  # 0B
+/Users/mrhua/Library/Caches/copilot  # 332.5MB
+/Users/mrhua/Library/Caches/iStat Menus 7  # 0B
+/Users/mrhua/Library/Caches/io.sentry  # 16KB
+/Users/mrhua/Library/Caches/kaku  # 86KB
+/Users/mrhua/Library/Caches/net.aiuo.pi-desktop.ShipIt  # 8KB
+/Users/mrhua/Library/Caches/openclaw  # 0B
+/Users/mrhua/Library/Caches/orca-updater  # 529.2MB
+/Users/mrhua/Library/Caches/pip  # 295.0MB
+/Users/mrhua/Library/Caches/ssu  # 0B
+/Users/mrhua/Library/Logs/AionUi  # 4KB
+/Users/mrhua/Library/Logs/Assistant  # 0B
+/Users/mrhua/Library/Logs/Baseband  # 0B
+/Users/mrhua/Library/Logs/CherryStudio  # 348KB
+/Users/mrhua/Library/Logs/CleanMyMac X Menu  # 193KB
+/Users/mrhua/Library/Logs/Comfy Desktop  # 221KB
+/Users/mrhua/Library/Logs/CoreSimulator  # 12KB
+/Users/mrhua/Library/Logs/CrashReporter  # 12KB
+/Users/mrhua/Library/Logs/DeepSeek Harness  # 0B
+/Users/mrhua/Library/Logs/DiagnosticReports/ExcUserFault_nsattributedstringagent-2026-12-04-154414.ips  # 33KB
+/Users/mrhua/Library/Logs/DiagnosticReports/Retired  # 90KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-CloudServices.json_2026-12-02-154831_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-ckks.json_2026-12-02-154833_mrhuadeMacBook-Pro.diag  # 41KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-ckks.json_2026-12-03-100240_mrhuadeMacBook-Pro.diag  # 20KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-local.json_2026-12-02-154834_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-local.json_2026-12-03-220201_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-networking.json_2026-12-02-154830_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-networking.json_2026-12-03-220157_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-networking.json_2026-12-04-100207_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-pcs.json_2026-12-02-154834_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-pcs.json_2026-12-03-100240_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-pcs.json_2026-12-03-220201_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-pcs.json_2026-12-04-100210_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-rootNetworking.json_2026-12-02-154830_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-sos.json_2026-12-02-154834_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-sos.json_2026-12-03-100240_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-sos.json_2026-12-03-220201_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-sos.json_2026-12-04-100210_mrhuadeMacBook-Pro.diag  # 4KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-transparency.json_2026-12-02-154833_mrhuadeMacBook-Pro.diag  # 29KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-transparency.json_2026-12-02-220158_mrhuadeMacBook-Pro.diag  # 12KB
+/Users/mrhua/Library/Logs/DiagnosticReports/SFA-transparency.json_2026-12-03-100239_mrhuadeMacBook-Pro.diag  # 12KB
+/Users/mrhua/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_2026-12-02-214856_mrhuadeMacBook-Pro.diag  # 33KB
+/Users/mrhua/Library/Logs/DiscRecording.log  # 4KB
+/Users/mrhua/Library/Logs/Homebrew  # 0B
+/Users/mrhua/Library/Logs/PhotosSearch.aapbz  # 4KB
+/Users/mrhua/Library/Logs/PrivacyPreservingMeasurement  # 3.2MB
+/Users/mrhua/Library/Logs/SiriTTSService  # 0B
+/Users/mrhua/Library/Logs/com.dbx.app  # 0B
+/Users/mrhua/Library/Logs/com.ugreen.desktop  # 0B
+/Users/mrhua/Library/Logs/iStat Menus 7  # 147KB
+/Users/mrhua/Library/Logs/net.oldj.switchhosts  # 29KB
+/Users/mrhua/Library/Logs/openclaw  # 5.2MB
+/Users/mrhua/Library/Logs/xterminal  # 205KB
+
+=== App caches ===
+/Users/mrhua/Library/Caches/com.apple.helpd/CSHelpIndex.plist  # 29KB
+/Users/mrhua/Library/Caches/com.apple.helpd/Generated  # 19.9MB
+/Users/mrhua/Library/Caches/com.apple.helpd/HSTS.plist  # 4KB
+/Users/mrhua/Library/Caches/com.apple.helpd/HelpCache.plist  # 37KB
+/Users/mrhua/Library/Caches/com.apple.helpd/fsCachedData  # 143KB
+/Users/mrhua/Library/Caches/GeoServices/ActiveTileGroup.pbd  # 279KB, counted under /Users/mrhua/Library/Caches/GeoServices
+/Users/mrhua/Library/Caches/GeoServices/ResourceManifest.pbd  # 319KB, counted under /Users/mrhua/Library/Caches/GeoServices
+/Users/mrhua/Library/Caches/GeoServices/Resources  # 51.4MB, counted under /Users/mrhua/Library/Caches/GeoServices
+/Users/mrhua/Library/Caches/GeoServices/SearchAttribution  # 8KB, counted under /Users/mrhua/Library/Caches/GeoServices
+/Users/mrhua/Library/Caches/GeoServices/SearchAttribution.pbd  # 70KB, counted under /Users/mrhua/Library/Caches/GeoServices
+/Users/mrhua/Library/Caches/com.apple.AppleMediaServices/DynamicUI  # 459KB
+/Users/mrhua/Library/Caches/com.apple.AppleMediaServices/Engagement  # 754KB
+/Users/mrhua/Library/Caches/com.apple.AppleMediaServices/Metrics  # 1.3MB
+/Users/mrhua/Library/Caches/com.apple.AppleMediaServices/Storage  # 37KB
+/Users/mrhua/Library/Caches/com.apple.parsecd/CustomFeedback  # 0B
+/Users/mrhua/Library/Caches/com.apple.parsecd/bag.plist  # 0B
+/Users/mrhua/Library/Caches/com.apple.parsecd/installed_app_whitelist_url  # 172KB
+/Users/mrhua/Library/Caches/com.apple.python/Applications  # 2.8MB
+/Users/mrhua/Library/Caches/com.apple.python/Library  # 483KB
+/Users/mrhua/Library/Caches/com.apple.python/Users  # 1.6MB
+
+=== Browsers ===
+/Users/mrhua/Library/Application Support/Google/GoogleUpdater/crx_cache/5380317a5e9954dfa47ded4ddf95f22360b6fb5b20a42b02682cf61e1e0084bf  # 788.8MB
+/Users/mrhua/Library/Application Support/Google/GoogleUpdater/crx_cache/metadata.json  # 4KB
+/Users/mrhua/Library/Application Support/Google/GoogleUpdater/updater.log.old  # 1.1MB
+
+=== Developer tools ===
+/Users/mrhua/.npm/_cacache/CACHEDIR.TAG  # 4KB
+/Users/mrhua/.npm/_cacache/content-v2  # 353.2MB
+/Users/mrhua/.npm/_cacache/index-v5  # 3.4MB
+/Users/mrhua/.npm/_cacache/tmp  # 0B
+/Users/mrhua/.npm/_logs/2026-12-04T03_43_26_269Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T03_43_26_349Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T03_43_26_825Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T03_43_26_968Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T05_25_56_729Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T05_26_48_789Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T05_27_02_447Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T06_27_30_322Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T06_27_35_249Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T07_20_59_377Z-debug-0.log  # 4KB
+/Users/mrhua/.npm/_logs/2026-12-04T07_24_32_292Z-debug-0.log  # 41KB
+/Users/mrhua/.npm/_logs/2026-12-04T07_54_29_600Z-debug-0.log  # 4KB
+/Users/mrhua/.oh-my-zsh/cache/appearance-probes  # 4KB
+/Users/mrhua/.oh-my-zsh/cache/grep-alias  # 4KB
+/Users/mrhua/.oh-my-zsh/cache/localhostname  # 4KB
+/Users/mrhua/Projects/aieditor/comfyui-webui/__pycache__  # 352KB
+/Users/mrhua/Projects/aieditor/comfyui-webui/tests/__pycache__  # 258KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/__pycache__  # 3.5MB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/_pyrepl/__pycache__  # 16KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/asyncio/__pycache__  # 635KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/collections/__pycache__  # 74KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/concurrent/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/concurrent/futures/__pycache__  # 49KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/ctypes/__pycache__  # 66KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/ctypes/macholib/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/email/__pycache__  # 446KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/encodings/__pycache__  # 70KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/html/__pycache__  # 131KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/http/__pycache__  # 184KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/importlib/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/importlib/metadata/__pycache__  # 78KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/importlib/resources/__pycache__  # 61KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/json/__pycache__  # 53KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/logging/__pycache__  # 213KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/multiprocessing/__pycache__  # 205KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/pathlib/__pycache__  # 90KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/re/__pycache__  # 106KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/sqlite3/__pycache__  # 12KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/sysconfig/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/tomllib/__pycache__  # 41KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/unittest/__pycache__  # 311KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/urllib/__pycache__  # 188KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/xml/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/xml/etree/__pycache__  # 106KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/xml/parsers/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/xmlrpc/__pycache__  # 57KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/zipfile/__pycache__  # 106KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/zipfile/_path/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/standalone-env/lib/python3.13/zoneinfo/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/__pycache__  # 377KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/alembic_db/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/alembic_db/versions/__pycache__  # 74KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/api_server/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/api_server/routes/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/api_server/routes/internal/__pycache__  # 12KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/api_server/services/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/app/__pycache__  # 254KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/app/assets/__pycache__  # 197KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/app/assets/api/__pycache__  # 94KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/app/assets/database/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/app/assets/database/queries/__pycache__  # 41KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/app/assets/services/__pycache__  # 193KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/app/database/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/__pycache__  # 1.9MB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/audio_encoders/__pycache__  # 147KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/background_removal/__pycache__  # 45KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/cldm/__pycache__  # 41KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/comfy_types/__pycache__  # 16KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/extra_samplers/__pycache__  # 49KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/image_encoders/__pycache__  # 70KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/k_diffusion/__pycache__  # 156KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/ace/__pycache__  # 156KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/ace/vae/__pycache__  # 78KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/anima/__pycache__  # 41KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/audio/__pycache__  # 106KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/aura/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/boogu/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/cascade/__pycache__  # 86KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/chroma/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/chroma_radiance/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/cogvideo/__pycache__  # 70KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/cosmos/__pycache__  # 139KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/cosmos/cosmos_tokenizer/__pycache__  # 74KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/depth_anything_3/__pycache__  # 102KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/ernie/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/fibo2/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/flux/__pycache__  # 90KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/flux3/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/genmo/joint_model/__pycache__  # 45KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/genmo/vae/__pycache__  # 33KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/hidream/__pycache__  # 45KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/hidream_o1/__pycache__  # 49KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/hunyuan3d/__pycache__  # 61KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/hunyuan3dv2_1/__pycache__  # 33KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/hunyuan_video/__pycache__  # 74KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/hydit/__pycache__  # 66KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/ideogram4/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/joyimage/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/kandinsky5/__pycache__  # 37KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/krea2/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/lens/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/lightricks/__pycache__  # 168KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/lightricks/vae/__pycache__  # 168KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/lightricks/vocoders/__pycache__  # 37KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/lumina/__pycache__  # 66KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/mage_flow/__pycache__  # 45KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/minimax/__pycache__  # 193KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/minimax_music/__pycache__  # 66KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/mmaudio/vae/__pycache__  # 82KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/models/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/modules/__pycache__  # 94KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/modules/diffusionmodules/__pycache__  # 176KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/modules/distributions/__pycache__  # 12KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/modules/encoders/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/moge/__pycache__  # 106KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/moss_image/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/omnigen/__pycache__  # 33KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/pan2/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/pixart/__pycache__  # 37KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/pixeldit/__pycache__  # 53KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/qwen_image/__pycache__  # 45KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/qwen_image21/__pycache__  # 45KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/raft/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/rt_detr/__pycache__  # 57KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/sam3/__pycache__  # 184KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/sam3d_body/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/sam3d_body/mhr/__pycache__  # 45KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/sam3d_body/model/__pycache__  # 94KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/seedvr/__pycache__  # 213KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/sensenova/__pycache__  # 70KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/supir/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/trellis2/__pycache__  # 160KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/triposplat/__pycache__  # 74KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/wan/__pycache__  # 348KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/ldm/yue2/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/t2i_adapter/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/taesd/__pycache__  # 37KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/text_encoders/__pycache__  # 1.1MB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy/weight_adapter/__pycache__  # 135KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/__pycache__  # 12KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/input/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/internal/__pycache__  # 53KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/latest/__pycache__  # 193KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/latest/_input/__pycache__  # 41KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/latest/_input_impl/__pycache__  # 119KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/latest/_util/__pycache__  # 25KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/torch_helpers/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/v0_0_1/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api/v0_0_2/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api_nodes/__pycache__  # 2.5MB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api_nodes/apis/__pycache__  # 848KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_api_nodes/util/__pycache__  # 225KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_config/__pycache__  # 16KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_execution/__pycache__  # 160KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/__pycache__  # 3.5MB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/frame_interpolation_models/__pycache__  # 33KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/mediapipe/__pycache__  # 61KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/mesh3d/fileio/__pycache__  # 41KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/mesh3d/postprocess/__pycache__  # 164KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/mesh3d/uv_unwrap/__pycache__  # 127KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/pose/__pycache__  # 33KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/sam3d_body/__pycache__  # 94KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/comfy_extras/sam3d_body/export/__pycache__  # 205KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/middleware/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/utils/__pycache__  # 29KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/aicg3d-h3-suite/__pycache__  # 4KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/aicg3d-h3-suite/aicg3d/__pycache__  # 176KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/aicg3d-h3-suite/aicg3d_h3easy/__pycache__  # 1.0MB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/aicg3d-h3-suite/aicg3d_h3goohai/__pycache__  # 238KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/aicg3d-h3-suite/aicg3d_sparktts/__pycache__  # 37KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/aicg3d-h3-suite/aicg3d_sparktts/utils/__pycache__  # 12KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/comfyui-zimage-mlx/__pycache__  # 8KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/comfyui-zimage-mlx/nodes/__pycache__  # 20KB
+/Users/mrhua/ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes/wild-h3c/__pycache__  # 33KB
+/Users/mrhua/Library/Logs/JetBrains/Daemon  # 20KB
+/Users/mrhua/Library/Logs/JetBrains/IntelliJIdea2026.3  # 319KB
+/Users/mrhua/Library/Logs/JetBrains/Toolbox  # 1.7MB
+/var/folders/k9/hqkzb_qn1vj5cj4mmpyvnbp80000gn/C/clang/ModuleCache  # 178.9MB
+/Users/mrhua/Library/Caches/SentryCrash/CleanMyMac-X  # 4KB, counted under /Users/mrhua/Library/Caches/SentryCrash
+/Users/mrhua/.cache/opencode/bin  # 0B
+/Users/mrhua/Library/Application Support/t3code-v2/Partitions/t3code-preview-a4d26868017c0ccffe2e/Cache/Cache_Data  # 0B
+/Users/mrhua/Library/Application Support/t3code-v2/Partitions/t3code-preview-a4d26868017c0ccffe2e/Cache/No_Vary_Search  # 0B
+/Users/mrhua/Library/Application Support/Cursor/User/globalStorage/anysphere.cursor-agent-worker/cursor-agent-worker-9de6576b49.log  # 889KB
+/Users/mrhua/Library/Application Support/Cursor/User/globalStorage/anysphere.cursor-agent-worker/cursor-agent-worker-14bd1c1425.log  # 643KB
+/Users/mrhua/Library/Application Support/Cursor/User/globalStorage/anysphere.cursor-agent-worker/cursor-agent-worker-87c466f109.log  # 70KB
+/Users/mrhua/Library/Application Support/Cursor/User/globalStorage/anysphere.cursor-agent-worker/cursor-agent-worker-d024f9719f.log  # 651KB
+/Users/mrhua/Library/Application Support/Cursor/User/globalStorage/anysphere.cursor-agent-worker/cursor-agent-worker-f404800f6d.log  # 643KB
+/Users/mrhua/Library/Application Support/Cursor/User/globalStorage/anysphere.cursor-agent-worker/cursor-agent-worker-6a1f17611a.log  # 139KB
+/Users/mrhua/Library/Developer/CoreSimulator/Caches/Personalization  # 0B
+/Users/mrhua/Library/Logs/CoreSimulator/CoreSimulator.log  # 12KB, counted under /Users/mrhua/Library/Logs/CoreSimulator
+/Users/mrhua/Library/Caches/com.apple.dt.Xcode/fsCachedData  # 602KB
+/Users/mrhua/Library/Application Support/Code/logs/20261202T104704  # 717KB
+/Users/mrhua/Library/Application Support/Code/logs/20261202T142711  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261202T143937  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261202T145955  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261202T150107  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261202T160433  # 2.4MB
+/Users/mrhua/Library/Application Support/Code/logs/20261202T160520  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261202T161333  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261202T170717  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261202T205308  # 2.5MB
+/Users/mrhua/Library/Application Support/Code/logs/20261203T093000  # 0B
+/Users/mrhua/Library/Application Support/Code/logs/20261204T133524  # 0B
+/Users/mrhua/Library/Application Support/Code/Cache/Cache_Data  # 24.2MB
+/Users/mrhua/Library/Application Support/Code/Cache/No_Vary_Search  # 8KB
+/Users/mrhua/Library/Application Support/Code/CachedExtensionVSIXs/anthropic.claude-code-2.1.334-darwin-arm64  # 187.7MB
+/Users/mrhua/Library/Application Support/Code/CachedExtensionVSIXs/anthropic.claude-code-2.1.336-darwin-arm64  # 192.0MB
+/Users/mrhua/Library/Application Support/Code/CachedExtensionVSIXs/ms-ceintl.vscode-language-pack-zh-hans-1.148.2026120321  # 688KB
+/Users/mrhua/Library/Application Support/Code/CachedExtensionVSIXs/ms-python.vscode-python-envs-1.46.0-darwin-arm64  # 1.8MB
+/Users/mrhua/Library/Application Support/Code/CachedExtensionVSIXs/ms-vscode-remote.remote-containers-0.486.0  # 2.2MB
+/Users/mrhua/Library/Application Support/Code/CachedData/661626d0e72f97806550790a98fb87116c9db825  # 16.7MB
+/Users/mrhua/Library/Application Support/Code/CachedData/fd90a6deb021003d28f232fd2199a70348aa3d28  # 17.9MB
+/Users/mrhua/Library/Application Support/Code/WebStorage/11/CacheStorage/1e8a184d-f081-428d-a8bb-315bb919b21d  # 1.0MB
+/Users/mrhua/Library/Application Support/Code/WebStorage/11/CacheStorage/index.txt  # 4KB
+/Users/mrhua/Library/Application Support/Code/WebStorage/6/CacheStorage/1b1433c1-544a-4860-bb2e-4404f0c8757d  # 3.3MB
+/Users/mrhua/Library/Application Support/Code/WebStorage/6/CacheStorage/index.txt  # 4KB
+/Users/mrhua/Library/Application Support/Code/WebStorage/8/CacheStorage/82f4de23-23ac-4101-91dc-9aef2e0b40eb  # 7.6MB
+/Users/mrhua/Library/Application Support/Code/WebStorage/8/CacheStorage/index.txt  # 4KB
+/Users/mrhua/.vscode/extensions/anthropic.claude-code-2.1.334-darwin-arm64  # 419.1MB
+/Users/mrhua/.vscode/extensions/ms-ceintl.vscode-language-pack-zh-hans-1.131.2026090407  # 2.6MB
+/Users/mrhua/.vscode/extensions/ms-python.vscode-python-envs-1.44.0-darwin-arm64  # 11.7MB
+/Users/mrhua/.vscode/extensions/ms-vscode-remote.remote-containers-0.481.0  # 7.5MB
+
+=== Apps & utilities ===
+/Users/mrhua/Movies/JianyingPro/User Data/Cache/recognize  # 0B
+/Users/mrhua/Movies/JianyingPro/User Data/Cache/frameThumbnail  # 24.5MB
+/Users/mrhua/Movies/JianyingPro/User Data/Cache/audioWave  # 29.1MB
+/Users/mrhua/Movies/JianyingPro/User Data/Cache/AlgorithmCache  # 25KB
+/Users/mrhua/Movies/JianyingPro/User Data/Cache/ILASDKDB  # 516KB
+/Users/mrhua/Movies/JianyingPro/User Data/Cache/ttsTemp  # 0B
+/Users/mrhua/.zcompdump-mrhuadeMacBook-Pro-5.9  # 53KB
+/Users/mrhua/.zcompdump-mrhuadeMacBook-Pro-5.9.zwc  # 119KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Cache  # 25KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Code Cache  # 16KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Cookies  # 20KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Cookies-journal  # 0B
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/DIPS  # 37KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/DIPS-wal  # 397KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/DawnGraphiteCache  # 561KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/DawnWebGPUCache  # 561KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/GPUCache  # 561KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/IndexedDB  # 20KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Local State  # 4KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Local Storage  # 20KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Network Persistent State  # 4KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Preferences  # 4KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Session Storage  # 20KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Shared Dictionary  # 53KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/SharedStorage  # 4KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/SharedStorage-wal  # 0B
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Trust Tokens  # 37KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/Trust Tokens-journal  # 0B
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/WebStorage  # 41KB
+/Users/mrhua/Library/Application Support/mihomo-party/Cache/blob_storage  # 0B
+/Users/mrhua/Library/Application Support/mihomo-party/logs/core-2026-12-02.log  # 10.1MB
+/Users/mrhua/Library/Application Support/mihomo-party/logs/core-2026-12-03.log  # 8.0MB
+/Users/mrhua/Library/Application Support/mihomo-party/logs/core-2026-12-04.log  # 8.4MB
+/Users/mrhua/Library/Application Support/mihomo-party/logs/party.mihomo.helper.log  # 33KB
+/Users/mrhua/Library/Application Support/mihomo-party/logs/sub-store-2026-12-02.log  # 8KB
+
+=== Application Support ===
+/Users/mrhua/Library/Application Support/Code/Code Cache/js  # 8KB
+/Users/mrhua/Library/Application Support/Code/Code Cache/wasm  # 8KB
+/Users/mrhua/Library/Application Support/Code/Code Cache/electron-preload  # 8KB
+/Users/mrhua/Library/Application Support/Code/GPUCache/data_1  # 270KB
+/Users/mrhua/Library/Application Support/Code/GPUCache/data_0  # 45KB
+/Users/mrhua/Library/Application Support/Code/GPUCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Code/GPUCache/data_2  # 1.1MB
+/Users/mrhua/Library/Application Support/Code/GPUCache/data_3  # 4.2MB
+/Users/mrhua/Library/Application Support/Code/DawnGraphiteCache/data_1  # 270KB
+/Users/mrhua/Library/Application Support/Code/DawnGraphiteCache/data_0  # 8KB
+/Users/mrhua/Library/Application Support/Code/DawnGraphiteCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Code/DawnGraphiteCache/data_2  # 8KB
+/Users/mrhua/Library/Application Support/Code/DawnGraphiteCache/data_3  # 8KB
+/Users/mrhua/Library/Application Support/Code/DawnWebGPUCache/data_1  # 270KB
+/Users/mrhua/Library/Application Support/Code/DawnWebGPUCache/data_0  # 8KB
+/Users/mrhua/Library/Application Support/Code/DawnWebGPUCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Code/DawnWebGPUCache/data_2  # 8KB
+/Users/mrhua/Library/Application Support/Code/DawnWebGPUCache/data_3  # 8KB
+/Users/mrhua/Library/Application Support/Doubao/GrShaderCache/data_1  # 270KB
+/Users/mrhua/Library/Application Support/Doubao/GrShaderCache/data_0  # 8KB
+/Users/mrhua/Library/Application Support/Doubao/GrShaderCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Doubao/GrShaderCache/data_2  # 8KB
+/Users/mrhua/Library/Application Support/Doubao/GrShaderCache/data_3  # 8KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000013  # 18KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000014  # 20KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000012  # 18KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/data_1  # 532KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_00000f  # 22KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_00000a  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000008  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000001  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000006  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/data_0  # 45KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000007  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000009  # 20KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000010  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000011  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000005  # 19KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000002  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_00000b  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/data_2  # 1.1MB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_00000e  # 19KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000003  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_000004  # 17KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/data_3  # 4.2MB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_00000d  # 20KB
+/Users/mrhua/Library/Application Support/Doubao/GraphiteDawnCache/f_00000c  # 18KB
+/Users/mrhua/Library/Application Support/Trae CN/Code Cache/js  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/Code Cache/wasm  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/GPUCache/data_1  # 270KB
+/Users/mrhua/Library/Application Support/Trae CN/GPUCache/data_0  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/GPUCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Trae CN/GPUCache/data_2  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/GPUCache/data_3  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnGraphiteCache/data_1  # 270KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnGraphiteCache/data_0  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnGraphiteCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnGraphiteCache/data_2  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnGraphiteCache/data_3  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnWebGPUCache/data_1  # 270KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnWebGPUCache/data_0  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnWebGPUCache/index  # 263KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnWebGPUCache/data_2  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/DawnWebGPUCache/data_3  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/Cache/Cache_Data  # 7.3MB
+/Users/mrhua/Library/Application Support/Trae CN/Cache/No_Vary_Search  # 8KB
+/Users/mrhua/Library/Application Support/Trae CN/CachedData/777b105d1500f5cc141703b7558c530188658a27  # 68.3MB
+
+# ============================================
+# Summary
+# ============================================
+# Potential cleanup: 5.41GB
+# Items: 422
+# Categories: 6

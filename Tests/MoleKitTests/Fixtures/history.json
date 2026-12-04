@@ -1,0 +1,69 @@
+{
+  "logs": {"operations": "/Users/mrhua/Library/Logs/mole/operations.log", "deletions": "/Users/mrhua/Library/Logs/mole/deletions.log"},
+  "limit": 20,
+  "sessions": [
+    {
+      "command": "uninstall",
+      "run_id": "",
+      "attribution": "command",
+      "started_at": "2026-12-04 15:54:17",
+      "ended_at": "2026-12-04 15:54:17",
+      "items": 0,
+      "size": "0B",
+      "operation_count": 0,
+      "failed_tasks": 0,
+      "actions": {"removed": 0, "trashed": 0, "skipped": 0, "failed": 0, "rebuilt": 0, "other": 0}
+    },
+    {
+      "command": "uninstall",
+      "run_id": "20261204153218-12158-27252-10326",
+      "attribution": "run",
+      "started_at": "2026-12-04 15:32:18",
+      "ended_at": "2026-12-04 15:32:19",
+      "items": 0,
+      "size": "0B",
+      "operation_count": 0,
+      "failed_tasks": 0,
+      "actions": {"removed": 0, "trashed": 0, "skipped": 0, "failed": 0, "rebuilt": 0, "other": 0}
+    },
+    {
+      "command": "optimize-dry-run",
+      "run_id": "20261204153206-11246-16619-25294",
+      "attribution": "run",
+      "started_at": "2026-12-04 15:32:06",
+      "ended_at": "",
+      "items": 0,
+      "size": "0B",
+      "operation_count": 0,
+      "failed_tasks": 0,
+      "actions": {"removed": 0, "trashed": 0, "skipped": 0, "failed": 0, "rebuilt": 0, "other": 0}
+    },
+    {
+      "command": "clean-dry-run",
+      "run_id": "20261204152050-79337-6056-22357",
+      "attribution": "run",
+      "started_at": "2026-12-04 15:20:50",
+      "ended_at": "2026-12-04 15:21:44",
+      "items": 458,
+      "size": "5.25GB",
+      "operation_count": 80,
+      "failed_tasks": 0,
+      "actions": {"removed": 0, "trashed": 0, "skipped": 80, "failed": 0, "rebuilt": 0, "other": 0}
+    },
+    {
+      "command": "clean",
+      "run_id": "20261202095002-7880-1509-32288",
+      "attribution": "run",
+      "started_at": "2026-12-02 09:50:02",
+      "ended_at": "2026-12-02 09:51:58",
+      "items": 528,
+      "size": "1.59GB",
+      "operation_count": 1069,
+      "failed_tasks": 0,
+      "actions": {"removed": 974, "trashed": 0, "skipped": 95, "failed": 0, "rebuilt": 0, "other": 0}
+    }
+  ],
+  "deletions": [
+
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scan_status": "complete",
+  "path": "/tmp/mole-fixture-dir",
+  "overview": false,
+  "entries": [
+    {
+      "scan_status": "complete",
+      "name": "big.bin",
+      "path": "/tmp/mole-fixture-dir/big.bin",
+      "size": 5242880,
+      "is_dir": false,
+      "last_access": "2026-12-04T07:55:13Z"
+    },
+    {
+      "scan_status": "complete",
+      "name": "small.txt",
+      "path": "/tmp/mole-fixture-dir/small.txt",
+      "size": 6,
+      "is_dir": false,
+      "last_access": "2026-12-04T07:55:13Z"
+    }
+  ],
+  "large_files": [
+    {
+      "name": "big.bin",
+      "path": "/tmp/mole-fixture-dir/big.bin",
+      "size": 5242880
+    }
+  ],
+  "total_size": 5242886,
+  "total_files": 2
+}

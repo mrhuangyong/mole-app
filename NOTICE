@@ -1,0 +1,13 @@
+Mole Desktop
+Copyright (c) 2026 Mole Desktop contributors
+
+This project is a graphical desktop front-end for Mole (https://github.com/tw93/Mole),
+which is licensed under the GNU General Public License, version 3.
+
+Mole Desktop itself is therefore distributed under GPL-3.0 (see LICENSE).
+It shells out to the `mo` CLI and parses its output; it does not incorporate
+upstream source code, but it is a derivative work of Mole for licensing
+purposes and must be shared under the same license when distributed.
+
+Upstream:  https://github.com/tw93/Mole
+License:   GPL-3.0-only (see LICENSE)

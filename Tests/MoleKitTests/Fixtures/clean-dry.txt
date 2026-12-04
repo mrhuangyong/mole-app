@@ -1,0 +1,97 @@
+
+Clean Your Mac
+
+Dry Run Mode, Preview only, no deletions
+
+◎ System caches need sudo, run sudo -v && mo clean --dry-run for full preview
+
+⚙ Apple Silicon | Free space: 279.30GB
+⚙ Whitelist: 25 core patterns active
+
+➤ User essentials
+  ○ User app cache · 32 items, 2.93GB dry
+  ○ User app logs · 43 items, 9.9MB dry
+  ◎ Trash · skipped, grant Full Disk Access to your terminal
+
+➤ App caches
+  ○ macOS Help system cache · 5 items, 20.1MB dry
+  ○ Maps geo tile cache · 5 items, 52.0MB dry
+  ○ Apple Media Services cache · 4 items, 2.6MB dry
+  ○ Parsecd cache · 3 items, 172KB dry
+  ○ Apple Python cache · 3 items, 4.8MB dry
+
+➤ Browsers
+  ○ GoogleUpdater CRX cache · 2 items, 788.8MB dry
+  ○ GoogleUpdater old files · 1.1MB dry
+
+➤ Cloud & Office
+  ✓ Nothing to clean
+
+➤ Developer tools
+  ○ npm cache · would clean
+  ○ npm cache directory · 4 items, 356.6MB dry
+  ○ npm logs · 12 items, 86KB dry
+  ○ pnpm cache · would clean
+  ○ pip cache · would clean
+  ○ uv cache · would clean
+  ○ Docker build cache and dangling images · would prune, build cache unused for 7 days
+  ○ Oh My Zsh cache · 3 items, 12KB dry
+  ○ Python bytecode cache · comfyui-webui · 2 dirs, 610KB dry
+  ○ Python bytecode cache · ComfyUI-Installs · 32 dirs, 7.0MB dry
+  ○ Python bytecode cache · ComfyUI · 118 dirs, 18.0MB dry
+  ○ Python bytecode cache · aicg3d-h3-suite · 6 dirs, 1.5MB dry
+  ○ Python bytecode cache · comfyui-zimage-mlx · 2 dirs, 29KB dry
+  ○ Python bytecode cache · wild-h3c · 1 dir, 33KB dry
+  ◎ Project caches · skipped 1 slow/incomplete root scan
+  ○ JetBrains IDE logs · 3 items, 2.0MB dry
+  ○ Clang module cache · 178.9MB dry
+  ○ Sentry crash reports · 4KB dry
+  ○ Cursor Agent worker logs · 6 items, 3.0MB dry
+  ○ CoreSimulator logs · 12KB dry
+  ○ Xcode cache · 602KB dry
+  ○ VS Code cache · 27 items, 460.8MB dry
+  ○ Obsolete VS Code extension · 419.1MB dry
+  ○ Obsolete VS Code extension · 2.6MB dry
+  ○ Obsolete VS Code extension · 11.7MB dry
+  ○ Obsolete VS Code extension · 7.5MB dry
+
+➤ Apps & utilities
+  ○ JianyingPro generated cache · 6 items, 54.2MB dry
+  ○ Zsh completion cache · 2 items, 172KB dry
+  ○ mihomo-party cache · 27 items, 29.0MB dry
+
+➤ Virtualization
+  ✓ Nothing to clean
+
+➤ Application Support
+  ○ Application Support logs/caches · 150.3MB dry
+
+➤ App leftovers
+  ✓ Nothing to clean
+
+➤ Apple Silicon updates
+  ✓ Nothing to clean
+
+➤ Device backups & firmware
+  ✓ Nothing to clean
+
+➤ Time Machine
+  ✓ Nothing to clean
+
+➤ Large files
+  ⊙ Docker storage · Images 10.44GB, 1.782GB reclaimable · Containers 1.721GB · Volumes 13.35GB, 270MB reclaimable · Build cache 16.22GB, 13.07GB reclaimable
+  ⊙ pnpm store · 2.11GB · v10 and v11 stores · ~/Library/pnpm/store
+  ⊙ Hugging Face cache · 14.79GB · ~/.cache/huggingface
+  ⊙ JetBrains old version data · 2.52GB · ~/Library/Application Support/JetBrains/IntelliJIdea2026.2
+
+➤ Project artifacts
+  ⊙ Build artifacts · 8 dirs, 61KB+ · mo purge
+
+
+======================================================================
+Dry run complete - no changes made
+Potential space: 5.41GB · 422 items
+Detailed file list: /Users/mrhua/.config/mole/clean-list.txt
+Skipped in this preview · Chrome, Codex, Cursor, Feishu/Lark
+======================================================================
+
